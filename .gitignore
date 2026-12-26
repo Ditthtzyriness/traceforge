@@ -1,0 +1,5 @@
+node_modules/
+dist/
+.traceforge/
+*.log
+.DS_Store
